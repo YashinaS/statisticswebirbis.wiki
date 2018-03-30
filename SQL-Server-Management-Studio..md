@@ -1,1 +1,1 @@
-SQL Server Management Studio.
+ADOConnection1.ConnectionString := 'Provider=MSDASQL.1;Password=lViw0V5LHLNnWljJ;Persist Security Info=True;User ID=statistic;Extended Properties="Driver=MySQL ODBC 5.3 ANSI Driver;SERVER=192.168.125.253;UID=statistic;PWD=lViw0V5LHLNnWljJ;DATABASE=statistic;PORT=3306;"';
